@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Tenant - Daftar Layanan & Harga</title>
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="css/custom-tenant.css" rel="stylesheet">
+    <link href="css/dark-mode.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+    <div id="wrapper">
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">Tenant Panel</div>
+            </a>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="promos.html">
+                    <i class="fas fa-fw fa-bullhorn"></i>
+                    <span>Pengajuan Promo</span>
+                </a>
+            </li>
+            <hr class="sidebar-divider">
+            <li class="nav-item active">
+                <a class="nav-link" href="services.html">
+                    <i class="fas fa-fw fa-tags"></i>
+                    <span>Layanan & Harga</span>
+                </a>
+            </li>
+            <hr class="sidebar-divider d-none d-md-block">
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+        </ul>
+
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown">
+                                <span id="tenant-welcome" class="mr-2 text-gray-600 small">Tenant</span>
+                                <img class="img-profile rounded-circle" src="img/undraw_profile_2.svg">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="container-fluid">
+                    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+                        <h1 class="h3 mb-0 text-gray-800">Daftar Produk & Layanan</h1>
+                    </div>
+
+                    <div class="alert alert-info border-left-info shadow-sm">
+                        <i class="fas fa-info-circle mr-1"></i>
+                        Halaman ini menampilkan daftar jasa periklanan digital yang tersedia untuk dibeli oleh Tenant.
+                    </div>
+
+                    <h4 class="font-weight-bold text-gray-800 mb-3">Paket Iklan Berdasarkan Klik (Pay Per Click)</h4>
+                    <p class="mb-4">Iklan Anda akan tayang di <strong>Landing Page WiFi Public Area</strong> sampai
+                        kuota klik tercapai.
+                        Cocok untuk menargetkan traffic spesifik di lokasi keramaian.</p>
+
+                    <div class="row">
+                        <!-- Paket Basic -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="card border-left-primary shadow h-100 py-2">
+                                <div class="card-body">
+                                    <div class="row no-gutters align-items-center">
+                                        <div class="col mr-2">
+                                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">Paket
+                                                Basic</div>
+                                            <div class="h5 mb-0 font-weight-bold text-gray-800">100 Klik</div>
+                                            <div class="mt-3 text-lg font-weight-bold text-dark">Rp 50.000</div>
+                                            <ul class="mt-3 small text-gray-600 pl-3">
+                                                <li>Tayang di Carousel Utama</li>
+                                                <li>Masa aktif selamanya (sampai klik habis)</li>
+                                                <li>Laporan realtime</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-auto">
+                                            <i class="fas fa-mouse-pointer fa-2x text-gray-300"></i>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <a href="promos.html" class="btn btn-primary btn-block btn-sm">Beli Paket</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paket Standard -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="card border-left-success shadow h-100 py-2">
+                                <div class="card-body">
+                                    <div class="row no-gutters align-items-center">
+                                        <div class="col mr-2">
+                                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">Paket
+                                                Standard</div>
+                                            <div class="h5 mb-0 font-weight-bold text-gray-800">500 Klik</div>
+                                            <div class="mt-3 text-lg font-weight-bold text-dark">Rp 200.000</div>
+                                            <ul class="mt-3 small text-gray-600 pl-3">
+                                                <li>Tayang di Carousel Utama</li>
+                                                <li>Prioritas display menengah</li>
+                                                <li><b>Hemat Rp 50.000</b></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-auto">
+                                            <i class="fas fa-ad fa-2x text-gray-300"></i>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <a href="promos.html" class="btn btn-success btn-block btn-sm">Beli Paket</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paket Premium -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="card border-left-warning shadow h-100 py-2">
+                                <div class="card-body">
+                                    <div class="row no-gutters align-items-center">
+                                        <div class="col mr-2">
+                                            <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">Paket
+                                                Pro</div>
+                                            <div class="h5 mb-0 font-weight-bold text-gray-800">1000 Klik</div>
+                                            <div class="mt-3 text-lg font-weight-bold text-dark">Rp 350.000</div>
+                                            <ul class="mt-3 small text-gray-600 pl-3">
+                                                <li>Tayang di Carousel Utama</li>
+                                                <li>Prioritas display tertinggi</li>
+                                                <li><b>Hemat Rp 150.000</b></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-auto">
+                                            <i class="fas fa-star fa-2x text-gray-300"></i>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <a href="promos.html" class="btn btn-warning btn-block btn-sm">Beli Paket</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="font-weight-bold text-gray-800 mb-3 mt-4">Paket Premium (Full Page Banner)</h4>
+                    <p class="mb-4">Iklan muncul sebagai Pop-up layar penuh (Interstitial) setiap kali pengguna
+                        terhubung ke WiFi.</p>
+
+                    <div class="row">
+                        <!-- Paket Harian -->
+                        <div class="col-lg-6 col-md-6 mb-4">
+                            <div class="card border-left-info shadow h-100 py-2">
+                                <div class="card-body">
+                                    <div class="row no-gutters align-items-center">
+                                        <div class="col mr-2">
+                                            <div class="text-xs font-weight-bold text-info text-uppercase mb-1">Sewa
+                                                Harian</div>
+                                            <div class="h5 mb-0 font-weight-bold text-gray-800">1 Hari (24 Jam)</div>
+                                            <div class="mt-3 text-lg font-weight-bold text-dark">Rp 500.000</div>
+                                            <ul class="mt-3 small text-gray-600 pl-3">
+                                                <li>Full Screen Banner (Interstitial)</li>
+                                                <li>Tayang ke 100% pengguna WiFi</li>
+                                                <li>Wajib booking H-3</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-auto">
+                                            <i class="fas fa-calendar-day fa-2x text-gray-300"></i>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <a href="promos.html" class="btn btn-info btn-block btn-sm">Hubungi Admin</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>© 2025 Promosi Tenant - Platform Self-Service Ads (Proyek Mahasiswa)</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+    <script src="js/mock-data.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tenantWelcome = document.getElementById('tenant-welcome');
+            if (tenantWelcome) tenantWelcome.textContent = `Halo, ${MOCK_DATA.user.name}!`;
+        });
+    </script>
+</body>
+
+</html>

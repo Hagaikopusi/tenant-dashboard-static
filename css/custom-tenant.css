@@ -1,0 +1,193 @@
+/* Variabel disesuaikan dengan tema SB Admin 2 */
+:root {
+    --primary-color: #4e73df;
+    --secondary-color: #f6c23e;
+    --light-color: #ffffff;
+    --dark-text: #5a5c69;
+    --border-color: #e3e6f0;
+    --success-color: #1cc88a;
+    --error-color: #e74a3b;
+    --pending-color: #f6c23e;
+    --approved-color: #1cc88a;
+    --rejected-color: var(--error-color);
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.image-preview-container {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+.image-preview {
+    width: 100%;
+    max-width: 280px;
+    border-radius: .35rem;
+    border: 2px dashed var(--border-color);
+    display: none;
+    object-fit: cover;
+}
+.image-preview-container.active .image-preview {
+    display: block;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.submit-btn, .cancel-btn {
+    flex-grow: 1;
+}
+
+.message {
+    padding: 1rem;
+    margin-top: 1.5rem;
+    border-radius: .35rem;
+    display: none;
+    color: var(--light-color);
+    border: 1px solid transparent;
+}
+.message.success {
+    background-color: var(--success-color);
+    border-color: #18b67c;
+}
+.message.error {
+    background-color: var(--error-color);
+    border-color: #e13122;
+}
+
+.revise-notice {
+    background-color: #fff8dd;
+    border-left: 4px solid var(--pending-color);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: .35rem;
+    color: #c49a2c;
+    font-weight: 500;
+}
+
+.promo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.status-card {
+    background-color: #f8f9fc;
+    border: 1px solid var(--border-color);
+    border-left: 5px solid #dddfeb;
+    padding: 1.25rem;
+    border-radius: .35rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.status-card-info {
+    flex-grow: 1;
+}
+
+.status-card-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.status-card-info p {
+    font-size: 0.8rem;
+    color: #858796;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.status-actions-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.status-tag {
+    padding: .3rem .85rem;
+    border-radius: 10rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: var(--light-color);
+    text-align: center;
+}
+
+.status-tag.pending { background-color: var(--pending-color); }
+.status-tag.approved, .status-tag.countdown { background-color: var(--approved-color); }
+.status-tag.expired { background-color: var(--error-color); }
+.status-tag.rejected { background-color: var(--error-color); }
+
+.status-card-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+    flex-grow: 1;
+}
+
+.rejection-reason {
+    background-color: #fdf4f4;
+    border-left: 3px solid var(--rejected-color);
+    padding: .75rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    color: #a72d22;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rejection-reason strong {
+    color: #8b251c;
+}
+
+.revise-btn {
+    background-color: var(--secondary-color);
+    color: #855b06;
+    border: none;
+    padding: .375rem .75rem;
+    border-radius: .25rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.revise-btn:hover {
+    background-color: #f4b619;
+}
+
+.delete-btn-icon {
+    background: transparent;
+    border: none;
+    color: #858796;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.delete-btn-icon:hover {
+    background-color: #fdf4f4;
+    color: var(--error-color);
+}
+
+.empty-message {
+    color: #858796;
+    font-style: italic;
+    text-align: center;
+    padding: 1rem;
+}

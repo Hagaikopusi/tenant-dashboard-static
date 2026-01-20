@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Tenant - Pengajuan Promo</title>
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="css/custom-tenant.css" rel="stylesheet">
+    <link href="css/dark-mode.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+    <div id="wrapper">
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">Tenant Panel</div>
+            </a>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <hr class="sidebar-divider">
+            <li class="nav-item active">
+                <a class="nav-link" href="promos.html">
+                    <i class="fas fa-fw fa-bullhorn"></i>
+                    <span>Pengajuan Promo</span>
+                </a>
+            </li>
+            <hr class="sidebar-divider">
+            <li class="nav-item">
+                <a class="nav-link" href="services.html">
+                    <i class="fas fa-fw fa-tags"></i>
+                    <span>Layanan & Harga</span>
+                </a>
+            </li>
+            <hr class="sidebar-divider d-none d-md-block">
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+        </ul>
+
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown">
+                                <span id="tenant-welcome" class="mr-2 text-gray-600 small">Tenant</span>
+                                <img class="img-profile rounded-circle" src="img/undraw_profile_2.svg">
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="#" id="logout-link">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Logout
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="container-fluid">
+                    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+                        <h1 class="h3 mb-0 text-gray-800">Manajemen Promo</h1>
+                        <span id="current-date" class="text-gray-600"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <button id="add-promo-btn" class="btn btn-primary btn-icon-split" data-toggle="modal"
+                            data-target="#formPromoModal">
+                            <span class="icon text-white-50"><i class="fas fa-plus"></i></span>
+                            <span class="text">Tambah Pengajuan Promo</span>
+                        </button>
+                    </div>
+
+                    <div class="card shadow mb-4">
+                        <div class="card-header py-3 d-flex flex-row align-items-center justify-content-between">
+                            <h6 class="m-0 font-weight-bold text-primary">Log Status Pengajuan Promo Anda</h6>
+                            <button id="download-excel-btn" class="btn btn-sm btn-success shadow-sm">
+                                <i class="fas fa-file-excel fa-sm text-white-50"></i> Unduh Laporan (Excel)
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-bordered" id="promo-status-table" width="100%"
+                                    cellspacing="0">
+                                    <thead>
+                                        <tr>
+                                            <th>Judul Promo</th>
+                                            <th>Gambar</th>
+                                            <th>Jenis Promo</th>
+                                            <th>Kategori Promo</th>
+                                            <th>Status</th>
+                                            <th>Sisa Klik</th>
+                                            <th>Aksi</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="promo-status-tbody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>© 2025 Promosi Tenant - Platform Self-Service Ads (Proyek Mahasiswa)</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Modal Form Promo -->
+    <div class="modal fade" id="formPromoModal" tabindex="-1" role="dialog" aria-labelledby="formPromoModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="formPromoModalLabel">Formulir Pengajuan Promo</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close"><span
+                            aria-hidden="true">×</span></button>
+                </div>
+                <div class="modal-body">
+                    <form id="promo-form">
+                        <div class="form-group"><label>Judul Utama Promo</label><input type="text" id="title"
+                                class="form-control" required maxlength="41"><small class="form-text text-muted">0/41
+                                karakter</small></div>
+                        <div class="form-group"><label>Deskripsi Promo</label><textarea id="promo-description"
+                                class="form-control" rows="3" required
+                                placeholder="Deskripsi singkat promo ini..."></textarea></div>
+
+                        <div class="form-group">
+                            <label>Pilih Jenis Promo</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="promo-type" id="promo-type-biasa"
+                                    value="biasa" checked>
+                                <label class="form-check-label" for="promo-type-biasa">Promo Biasa</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="promo-type" id="promo-type-premium"
+                                    value="premium">
+                                <label class="form-check-label" for="promo-type-premium">Promo Premium</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Pilih Kuota Jumlah Klik</label>
+                            <select id="click-quota" class="form-control" required>
+                                <option value="100">100 Klik - Rp 50.000</option>
+                                <option value="500">500 Klik - Rp 200.000</option>
+                                <option value="1000">1000 Klik - Rp 350.000</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label>Upload Gambar Promo (330x420px)</label>
+                            <div class="custom-file">
+                                <input type="file" id="image-upload" class="custom-file-input"
+                                    accept="image/png, image/jpeg, image/webp">
+                                <label class="custom-file-label" for="image-upload" id="file-input-text">Pilih
+                                    file...</label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Tutup</button>
+                    <button type="button" id="submit-promo-button" class="btn btn-primary">Kirim untuk
+                        Persetujuan</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail Pembayaran (Dummy) -->
+    <div class="modal fade" id="paymentDetailModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Detail Pembayaran</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                            aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="alert alert-info">
+                        <strong>Simulasi Pembayaran</strong><br>
+                        Ini adalah versi statis. Klik "Bayar Sekarang" untuk mengaktifkan promo secara instan (dummy).
+                    </div>
+                    <button id="pay-now-btn" class="btn btn-success btn-lg"><i class="fas fa-credit-card"></i> Bayar
+                        Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+    <script src="js/mock-data.js"></script>
+    <script src="js/promos-static.js"></script>
+</body>
+
+</html>

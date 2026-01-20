@@ -1,0 +1,285 @@
+/* Variabel Global untuk Halaman Admin */
+:root {
+    --primary-color: #4e73df;
+    --secondary-color: #f6c23e;
+    --success-color: #1cc88a;
+    --danger-color: #e74a3b;
+    --info-color: #36b9cc;
+    --dark-text: #5a5c69;
+    --light-text: #858796;
+    --border-color: #e3e6f0;
+    --bg-light: #f8f9fc;
+}
+
+/* ==================== PERBAIKAN 1: Grid dibuat lebih fleksibel ==================== */
+.promo-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem; }
+/* ================================================================================= */
+
+/* ==================== PERBAIKAN 2: Kartu diberi lebar maksimal ==================== */
+.promo-card {
+    border: 1.5px solid var(--border-color);
+    box-shadow: 0 4px 24px 0 rgba(58,59,69,.13);
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 100%;
+    min-height: 650px;
+    transition: box-shadow 0.25s, transform 0.2s;
+    position: relative;
+}
+.promo-card:hover {
+    box-shadow: 0 8px 32px 0 rgba(78,115,223,0.18);
+    transform: translateY(-6px) scale(1.025);
+    z-index: 2;
+}
+.promo-card > img {
+    width: 330px;
+    height: 420px;
+    object-fit: cover;
+    border-top-left-radius: 1.25rem;
+    border-top-right-radius: 1.25rem;
+    margin: 0 auto;
+    display: block;
+}
+.promo-card .promo-info {
+    padding: 1.25rem 1.25rem 0.75rem 1.25rem;
+    flex-grow: 1;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.4rem;
+}
+.promo-card .promo-info h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.promo-card .promo-info p {
+    margin: 0.25rem 0;
+    font-size: 0.93rem;
+    color: var(--dark-text);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.promo-card .promo-info .info-icon {
+    color: var(--info-color);
+    font-size: 1.1em;
+    margin-right: 0.3em;
+}
+.promo-card .payment-note {
+    min-height: 28px;
+    display: flex;
+    align-items: center;
+    color: var(--danger-color);
+    font-size: 0.95rem;
+    font-weight: 600;
+    gap: 0.4rem;
+}
+.promo-card .badge {
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 0.7rem;
+    padding: 0.35em 0.9em;
+    margin-right: 0.4em;
+    margin-top: 0.3em;
+    margin-bottom: 0.3em;
+    letter-spacing: 0.02em;
+    box-shadow: 0 1px 4px rgba(78,115,223,0.08);
+}
+.promo-card .badge-promo-biasa {
+    background: #e3e6f0;
+    color: #4e73df;
+}
+.promo-card .badge-promo-premium {
+    background: linear-gradient(45deg, #ffd700, #ffed4e);
+    color: #b8860b;
+    border: 1px solid #ffe066;
+}
+.promo-card .badge-status-menunggu {
+    background: #fff3cd;
+    color: #856404;
+}
+.promo-card .badge-status-aktif {
+    background: #d4edda;
+    color: #155724;
+}
+.promo-card .badge-status-expired {
+    background: #f8d7da;
+    color: #721c24;
+}
+.promo-card .progress {
+    height: 0.7rem;
+    border-radius: 0.5rem;
+    margin-bottom: 0.7rem;
+    background: #f1f3fa;
+}
+.promo-card .progress-bar {
+    border-radius: 0.5rem;
+}
+.promo-card .promo-footer {
+    padding: 0.7rem 1.25rem 1.1rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.7rem;
+}
+.promo-card .promo-footer .btn {
+    border-radius: 0.7rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.45em 1.2em;
+    box-shadow: 0 1px 4px rgba(78,115,223,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+/* ================================================================================== */
+
+/* Banner Premium */
+.promo-card {
+    position: relative;
+}
+
+.premium-banner {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: linear-gradient(45deg, #ffd700, #ffed4e);
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.premium-banner i {
+    color: #ff6b35;
+    font-size: 0.9rem;
+}
+.promo-card .promo-info { padding: 1.25rem; flex-grow: 1; min-height: 120px; display: flex; flex-direction: column; justify-content: flex-start; }
+.promo-card .promo-info h3 { margin: 0 0 0.5rem 0; font-size: 1.1rem; font-weight: 600; }
+.promo-card .promo-info p { margin: 0.25rem 0; font-size: 0.85rem; }
+.promo-actions, .promo-status { padding: 1rem; background-color: var(--bg-light); display: flex; gap: 0.75rem; border-top: 1px solid var(--border-color); align-items: center; }
+.promo-actions .btn:not(.promo-delete-btn) { flex-grow: 1; }
+.promo-delete-btn { flex-grow: 0; }
+.promo-status { justify-content: space-between; }
+
+/* Style untuk tombol premium */
+.make-premium-btn {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+    font-weight: 600;
+}
+
+.make-premium-btn:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+    color: #212529;
+}
+
+.remove-premium-btn {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+    font-weight: 600;
+}
+
+.remove-premium-btn:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+    color: white;
+}
+.status-tag-admin { padding: 0.5rem 1rem; border-radius: 10rem; font-weight: 600; font-size: 0.8rem; color: white; white-space: nowrap; }
+.status-tag-admin.countdown { background-color: var(--success-color); }
+.status-tag-admin.expired { background-color: var(--danger-color); }
+.log-filters { display: flex; gap: 15px; align-items: center; flex-wrap: wrap; padding: 1rem; background-color: var(--bg-light); border-radius: .35rem; }
+.filter-group { display: flex; align-items: center; gap: 10px; }
+.log-table th { background-color: #f8f9fc; font-weight: 600; color: #4e73df; }
+.log-table .action-approved { color: var(--success-color); font-weight: 700; }
+.log-delete-btn { padding: .25rem .5rem; }
+.empty-message { color: var(--light-text); font-style: italic; text-align: center; padding: 1.5rem; }
+.pagination-controls{display:flex;justify-content:center;align-items:center;padding-top:20px;gap:15px;flex-wrap:wrap}
+.pagination-btn { padding: .375rem .75rem; border: 1px solid var(--border-color); background-color: white; color: var(--dark-text); border-radius: .35rem; transition: all .15s ease-in-out; }
+.pagination-btn:hover { background-color: var(--primary-color); color: white; border-color: var(--primary-color); }
+.pagination-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.page-jump-container{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--dark-text)}
+
+/* === THEME SWITCHER === */
+.theme-switcher-wrapper { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; }
+.theme-switcher { position: relative; display: inline-block; width: 60px; height: 34px; }
+.theme-switcher input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 34px; }
+.slider:before { position: absolute; content: ""; height: 26px; width: 26px; left: 4px; bottom: 4px; background-color: white; transition: .4s; border-radius: 50%; }
+input:checked + .slider { background-color: #4e73df; }
+input:checked + .slider:before { transform: translateX(26px); }
+
+/* === DARK MODE STYLES === */
+body.dark-mode { background-color: #1a1c23 !important; }
+body.dark-mode #content { background-color: #1a1c23; }
+body.dark-mode #content-wrapper, body.dark-mode .main-container { background-color: #1a1c23; }
+body.dark-mode .bg-white { background-color: #27293d !important; }
+body.dark-mode .card { background-color: #27293d; border-color: #444; }
+body.dark-mode .card-body { background-color: #27293d; }
+body.dark-mode .promo-info { background-color: #27293d; }
+body.dark-mode .card-header, 
+body.dark-mode .card-footer, 
+body.dark-mode .promo-actions, 
+body.dark-mode .promo-status, 
+body.dark-mode .log-filters { 
+    background-color: #343844; 
+    border-top-color: #444; 
+    border-bottom-color: #444;
+}
+body.dark-mode .text-gray-800, body.dark-mode .text-dark, body.dark-mode .m-0, body.dark-mode h1, body.dark-mode h3, body.dark-mode h6, body.dark-mode .page-jump-container span { color: #f8f9fc !important; }
+body.dark-mode .text-gray-600, body.dark-mode .text-gray-500, body.dark-mode .text-xs, body.dark-mode .card-body p, body.dark-mode .sticky-footer span, body.dark-mode label, body.dark-mode .empty-message { color: #b0b3b8 !important; }
+body.dark-mode .dropdown-menu { background-color: #27293d; border-color: #444; }
+body.dark-mode .dropdown-item { color: #b0b3b8; }
+body.dark-mode .dropdown-item:hover, body.dark-mode .dropdown-item:focus { color: #f8f9fc; background-color: #3a3b45; }
+body.dark-mode .dropdown-header { color: #f8f9fc; }
+body.dark-mode .table { color: #b0b3b8; }
+body.dark-mode .table th, body.dark-mode .log-table th { background-color: #3a3b45; border-color: #444; color: #f0f1f2 !important; }
+body.dark-mode .table td, body.dark-mode .log-table td { border-color: #444; }
+body.dark-mode .modal-content { background-color: #27293d; color: #f8f9fc; }
+body.dark-mode .modal-header, body.dark-mode .modal-footer { border-color: #444; }
+body.dark-mode .close, body.dark-mode .close:hover { color: white; text-shadow: none; }
+body.dark-mode .form-control { background-color: #3a3b45; color: #f8f9fc; border-color: #555; }
+body.dark-mode .form-control:focus { background-color: #444; color: #f8f9fc; border-color: var(--primary-color); box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25); }
+body.dark-mode .form-control::placeholder { color: #858796; }
+body.dark-mode .sticky-footer { background-color: #27293d !important; border-top-color: #444; }
+body.dark-mode .border-left-primary { border-left-color: #4e73df !important; }
+body.dark-mode .border-left-success { border-left-color: #1cc88a !important; }
+body.dark-mode .border-left-info { border-left-color: #36b9cc !important; }
+body.dark-mode .border-left-warning { border-left-color: #f6c23e !important; }
+body.dark-mode .border-left-danger { border-left-color: #e74a3b !important; }
+body.dark-mode .border-left-secondary { border-left-color: #858796 !important; }
+body.dark-mode .chart-area, body.dark-mode .chart-pie { background-color: transparent; }
+body.dark-mode .pagination-btn { background-color: #3a3b45; color: #b0b3b8; border-color: #444; }
+body.dark-mode .pagination-btn:hover { background-color: var(--primary-color); color: white; border-color: var(--primary-color); }
+
+/* Dark mode untuk banner premium */
+body.dark-mode .premium-banner {
+    background: linear-gradient(45deg, #ffd700, #ffed4e);
+    color: #000;
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+}
+
+/* Tambahkan aturan agar payment-note tetap menyisakan ruang walau tidak tampil */
+.promo-card .payment-note {
+    min-height: 28px;
+    display: block;
+}
